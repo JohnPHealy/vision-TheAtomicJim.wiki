@@ -12,3 +12,5 @@ Level map:
 Although it was satisfying when I got a mechanic working, or removed a bug, I most enjoyed the artistic side of level making.  The dusty fog, the lampposts and the pillars supporting this complex were all fun to make.  The only asset I imported was a free _hand painted stone texture_ made by **LowlyPoly**
 It can be found here:
 https://assetstore.unity.com/packages/2d/textures-materials/floors/hand-painted-stone-texture-73949#reviews
+
+To sum up, I began with a 2d ninja game, but without a concrete plan of how the game would work, it spun into a 3d game about avoiding spotlights.  (_Hitting one will sen you back to the start_).  My playtesting showed me flaws in the game as well as one or two in the design.  (Small things such as fog density being a bit too much or spotlights going a bit too fast.)  I struggled with the respawn script and certain animations bugging or moving around the map.  I found a lot of difficulty trying to put in UI messages for reaching the end.  I had a script that was supposed to display a message and slow down time slightly for dramatic effect but it didn't work after ages, so I worked on other things.
